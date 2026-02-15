@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Geetha ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    overflow-x: hidden;
+    color: white;
+}
+
+/* Glowing Name */
+.glow {
+    font-size: 45px;
+    font-weight: bold;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px white; }
+    to { text-shadow: 0 0 30px yellow, 0 0 40px pink; }
+}
+
+/* Typewriter */
+.typewriter {
+    font-size: 18px;
+    width: 80%;
+    margin: auto;
+    border-right: 2px solid white;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: typing 6s steps(60, end), blink 0.8s infinite;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 80% }
+}
+
+@keyframes blink {
+    50% { border-color: transparent }
+}
+
+/* Button */
+button {
+    margin-top: 30px;
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #ff4e73;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    color: #ff4e73;
+    padding: 30px;
+    border-radius: 20px;
+    width: 80%;
+    max-width: 400px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.3);
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<h1 class="glow">Geetha ❤️</h1>
+<h2>Happy Valentine’s Day My Love 💖</h2>
+
+<div class="typewriter">
+Geetha… from the first moment I saw you, my world changed forever.
+You are my peace, my happiness, my everything.
+I don't want just today with you…
+I want every tomorrow with you. ❤️
+</div>
+
+<button onclick="showPopup()">One Important Question 💍</button>
+
+<div class="popup" id="popup">
+<h2>Geetha 💖</h2>
+<p>
+Will you stay with me through every laugh,
+every tear,
+every dream,
+and every crazy moment?
+Will you be my forever? 💍❤️
+</p>
+<button onclick="startFireworks()">YES Bala 💘</button>
+</div>
+
+<script>
+function showPopup() {
